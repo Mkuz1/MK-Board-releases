@@ -1,11 +1,11 @@
 # MK Board — downloads
 
-**iPhone-style (Liquid Glass) and BlackBerry-style keyboards for Android: phones, tablets and foldables.**
+**An MK Glass keyboard and a Classic keycap keyboard for Android: phones, tablets and foldables.**
 
 ### ⬇️ [Download the latest APK](https://github.com/Mkuz1/MK-Board-releases/releases/latest)
 
 <p>
-<img src="screenshots/ios27_english_light.png" width="49%" alt="iOS 27 Liquid Glass keyboard">
+<img src="screenshots/ios27_english_light.png" width="49%" alt="Glass keyboard">
 <img src="screenshots/ios27_arabic_dark.png" width="49%" alt="Arabic keyboard">
 </p>
 <p>
@@ -17,7 +17,7 @@
 
 ## Install
 1. Download `MKBoard-x.y.z.apk` from the latest release and open it on your phone (Android 9 or newer). Allow "install unknown apps" when asked.
-2. Open **MK Board** → *Open keyboard settings* → turn on **MK Board · iPhone** and/or **MK Board · BlackBerry**.
+2. Open **MK Board** → *Open keyboard settings* → turn on **MK Board · Glass** and/or **MK Board · Classic**.
 3. *Switch keyboard…* → pick one.
 
 ## Updates
@@ -33,4 +33,4 @@ Nothing you type ever leaves your device. Predictions, learned words, shortcuts 
 Dictionary data: wordfreq and Wikipedia (CC BY-SA 4.0).
 
 ---
-This repository only hosts releases. MK Board is not affiliated with Apple or BlackBerry.
+This repository only hosts releases.
