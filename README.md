@@ -1,6 +1,6 @@
 # MK Board — downloads
 
-**A Liquid Glass keyboard and a Classic keycap keyboard for Android: phones, tablets and foldables.**
+**An MK Glass keyboard and a Classic keycap keyboard for Android: phones, tablets and foldables.**
 
 ### ⬇️ [Download the latest APK](https://github.com/Mkuz1/MK-Board-releases/releases/latest)
 
